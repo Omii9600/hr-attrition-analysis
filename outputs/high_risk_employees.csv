@@ -1,0 +1,142 @@
+EmployeeNumber,JobRole,Department,MonthlyIncome,OverTime,JobSatisfaction,YearsSinceLastPromotion,RiskScore,Attrition
+10,Laboratory Technician,Research & Development,2670,Yes,1,0,5,No
+21,Research Scientist,Research & Development,3298,Yes,2,0,4,No
+33,Research Scientist,Research & Development,3919,Yes,1,6,4,Yes
+45,Research Scientist,Research & Development,2293,Yes,4,2,4,Yes
+68,Sales Executive,Sales,5454,Yes,1,1,4,No
+80,Research Director,Research & Development,18740,Yes,3,13,4,No
+121,Sales Executive,Sales,5209,Yes,2,2,4,No
+124,Healthcare Representative,Research & Development,10673,Yes,1,9,5,No
+133,Human Resources,Human Resources,2073,Yes,1,0,4,Yes
+141,Research Director,Research & Development,18172,Yes,2,0,4,No
+161,Research Scientist,Research & Development,4963,Yes,2,4,4,Yes
+163,Sales Executive,Sales,6172,Yes,3,7,4,Yes
+164,Research Scientist,Research & Development,2368,No,2,4,4,No
+167,Sales Representative,Sales,1675,Yes,3,0,4,Yes
+184,Human Resources,Human Resources,6347,Yes,4,4,4,No
+205,Sales Representative,Sales,2306,Yes,3,4,5,No
+214,Research Scientist,Research & Development,3346,Yes,2,0,4,No
+224,Research Scientist,Research & Development,2566,Yes,3,0,4,No
+233,Research Scientist,Research & Development,3058,Yes,2,1,4,No
+238,Laboratory Technician,Research & Development,2088,No,2,7,4,No
+248,Sales Representative,Sales,3140,Yes,2,0,4,Yes
+267,Research Scientist,Research & Development,3564,Yes,1,1,4,No
+284,Research Scientist,Research & Development,2328,Yes,2,2,5,No
+297,Research Scientist,Research & Development,2657,Yes,1,0,4,Yes
+315,Research Scientist,Research & Development,2389,Yes,4,0,4,Yes
+325,Laboratory Technician,Research & Development,2436,Yes,4,0,4,Yes
+351,Laboratory Technician,Research & Development,2593,Yes,1,7,5,No
+363,Manager,Sales,16872,Yes,2,7,5,No
+374,Manager,Research & Development,19045,Yes,1,4,4,No
+376,Manager,Research & Development,11849,Yes,2,9,5,Yes
+382,Sales Executive,Sales,5605,Yes,1,7,4,No
+394,Laboratory Technician,Research & Development,2373,Yes,2,0,4,Yes
+403,Research Scientist,Research & Development,2326,Yes,4,1,4,No
+426,Research Scientist,Research & Development,2695,Yes,4,2,4,No
+429,Manager,Research & Development,17068,Yes,1,11,4,No
+434,Research Scientist,Research & Development,2478,Yes,2,1,5,No
+436,Sales Executive,Sales,5228,Yes,2,11,4,No
+454,Laboratory Technician,Research & Development,2119,Yes,1,0,5,Yes
+462,Manufacturing Director,Research & Development,7143,Yes,4,4,4,No
+474,Research Scientist,Research & Development,5974,Yes,1,6,4,No
+478,Sales Representative,Sales,2174,Yes,2,1,4,Yes
+493,Research Scientist,Research & Development,2657,Yes,2,2,4,No
+518,Manufacturing Director,Research & Development,4197,Yes,2,0,4,No
+605,Manufacturing Director,Research & Development,7406,Yes,1,5,5,No
+608,Human Resources,Human Resources,2741,Yes,3,1,4,Yes
+614,Sales Representative,Sales,1878,Yes,2,0,4,Yes
+622,Laboratory Technician,Research & Development,2340,Yes,4,0,4,Yes
+630,Research Scientist,Research & Development,5577,Yes,1,6,4,No
+702,Research Scientist,Research & Development,3348,Yes,1,9,4,Yes
+741,Research Scientist,Research & Development,2216,Yes,2,3,4,Yes
+746,Sales Executive,Sales,13770,Yes,3,11,4,No
+763,Research Scientist,Research & Development,2342,Yes,4,2,4,No
+780,Research Scientist,Research & Development,2686,Yes,4,7,5,Yes
+802,Research Scientist,Research & Development,2782,Yes,1,4,6,No
+803,Manufacturing Director,Research & Development,5980,Yes,1,4,4,No
+811,Laboratory Technician,Research & Development,1601,Yes,1,0,4,Yes
+816,Laboratory Technician,Research & Development,2319,Yes,1,0,4,Yes
+825,Research Director,Research & Development,19246,Yes,2,13,4,Yes
+846,Sales Executive,Sales,4779,Yes,2,7,4,No
+857,Sales Executive,Sales,6201,Yes,4,4,4,No
+874,Laboratory Technician,Research & Development,2818,Yes,4,0,4,No
+881,Research Scientist,Research & Development,2022,Yes,2,7,6,Yes
+910,Human Resources,Human Resources,2277,Yes,2,0,4,No
+911,Laboratory Technician,Research & Development,2795,Yes,4,0,4,Yes
+913,Research Scientist,Research & Development,2559,Yes,1,7,5,No
+918,Laboratory Technician,Research & Development,2380,Yes,4,0,4,Yes
+924,Healthcare Representative,Research & Development,6586,Yes,4,4,4,No
+927,Laboratory Technician,Research & Development,2778,Yes,4,1,4,Yes
+932,Laboratory Technician,Research & Development,2404,Yes,1,2,5,Yes
+939,Research Scientist,Research & Development,2799,Yes,1,0,4,No
+952,Sales Representative,Sales,2413,Yes,2,0,4,Yes
+959,Sales Representative,Sales,2121,Yes,2,0,4,Yes
+961,Healthcare Representative,Research & Development,5855,Yes,4,8,4,No
+986,Sales Executive,Sales,13194,Yes,2,0,4,Yes
+991,Research Scientist,Research & Development,2321,Yes,1,1,4,Yes
+994,Research Scientist,Research & Development,2404,Yes,1,0,4,Yes
+1010,Laboratory Technician,Research & Development,3743,Yes,2,0,4,Yes
+1014,Healthcare Representative,Research & Development,10388,Yes,3,10,4,No
+1015,Research Director,Research & Development,11416,Yes,1,1,4,No
+1016,Research Scientist,Research & Development,2600,Yes,1,0,4,Yes
+1034,Healthcare Representative,Research & Development,6385,Yes,2,6,4,No
+1053,Research Scientist,Research & Development,2042,Yes,1,1,4,Yes
+1061,Research Director,Research & Development,19237,Yes,3,7,4,No
+1100,Sales Executive,Sales,9582,Yes,1,4,4,Yes
+1108,Research Scientist,Research & Development,2313,Yes,2,2,4,Yes
+1131,Research Scientist,Research & Development,2070,Yes,2,2,4,No
+1167,Sales Executive,Sales,13758,Yes,1,13,5,Yes
+1175,Laboratory Technician,Research & Development,2515,Yes,4,0,4,Yes
+1202,Research Scientist,Research & Development,2168,Yes,4,1,4,No
+1237,Manufacturing Director,Research & Development,10252,Yes,1,7,4,No
+1241,Research Scientist,Research & Development,3579,Yes,2,5,4,No
+1243,Sales Executive,Sales,10377,Yes,4,4,4,No
+1244,Research Scientist,Research & Development,2235,Yes,1,6,6,No
+1248,Research Scientist,Research & Development,1859,Yes,2,0,4,Yes
+1251,Healthcare Representative,Research & Development,6833,Yes,1,0,4,No
+1275,Research Scientist,Research & Development,2875,Yes,4,2,4,No
+1278,Healthcare Representative,Research & Development,13577,Yes,2,15,4,No
+1282,Manager,Sales,19847,Yes,2,11,5,No
+1286,Laboratory Technician,Research & Development,2154,Yes,3,0,4,No
+1292,Research Scientist,Research & Development,2372,Yes,2,0,4,No
+1294,Manufacturing Director,Research & Development,5410,Yes,2,5,4,No
+1307,Manager,Research & Development,17123,Yes,2,15,4,No
+1319,Sales Executive,Sales,8446,Yes,2,7,5,Yes
+1324,Sales Executive,Sales,9852,Yes,3,9,4,No
+1331,Sales Representative,Sales,2302,Yes,2,2,4,Yes
+1360,Manufacturing Director,Research & Development,10008,Yes,1,5,5,Yes
+1373,Manufacturing Director,Research & Development,13402,Yes,2,15,4,No
+1389,Manufacturing Director,Research & Development,6179,Yes,3,6,4,Yes
+1396,Sales Executive,Sales,4078,Yes,2,1,4,No
+1405,Research Scientist,Research & Development,2394,Yes,3,7,4,Yes
+1448,Research Scientist,Research & Development,2127,Yes,3,0,4,No
+1489,Sales Executive,Sales,4599,Yes,2,10,4,Yes
+1494,Laboratory Technician,Research & Development,3172,Yes,1,0,4,Yes
+1541,Sales Representative,Sales,2308,Yes,3,5,4,No
+1547,Healthcare Representative,Research & Development,10124,Yes,4,13,4,No
+1556,Sales Representative,Sales,2644,Yes,4,1,4,No
+1569,Laboratory Technician,Research & Development,2074,Yes,1,0,4,Yes
+1576,Research Scientist,Research & Development,2367,No,1,7,4,No
+1604,Laboratory Technician,Research & Development,2408,Yes,2,0,4,Yes
+1605,Research Scientist,Research & Development,2814,Yes,3,1,4,No
+1649,Laboratory Technician,Research & Development,2166,Yes,1,0,5,Yes
+1669,Sales Executive,Sales,4187,Yes,2,0,4,No
+1674,Laboratory Technician,Research & Development,2587,Yes,1,2,5,No
+1691,Sales Representative,Sales,2655,Yes,3,7,4,Yes
+1758,Sales Executive,Sales,8564,Yes,1,0,4,Yes
+1783,Laboratory Technician,Research & Development,2398,Yes,1,0,4,Yes
+1790,Healthcare Representative,Research & Development,8321,Yes,1,5,4,No
+1792,Research Scientist,Research & Development,2342,Yes,2,2,5,Yes
+1818,Human Resources,Human Resources,2148,Yes,2,1,4,Yes
+1827,Manufacturing Director,Research & Development,10333,Yes,2,14,4,No
+1844,Human Resources,Human Resources,2335,Yes,1,2,4,Yes
+1850,Laboratory Technician,Research & Development,2379,Yes,4,0,4,No
+1862,Sales Executive,Sales,9907,Yes,2,2,4,Yes
+1868,Research Scientist,Research & Development,2439,Yes,4,1,4,Yes
+1878,Research Scientist,Research & Development,2472,Yes,2,0,4,Yes
+1905,Research Scientist,Research & Development,2307,Yes,1,3,4,Yes
+1937,Research Scientist,Research & Development,2133,Yes,2,0,4,No
+1952,Laboratory Technician,Research & Development,2867,No,1,7,4,No
+1968,Sales Executive,Sales,10448,Yes,1,2,4,Yes
+1998,Research Scientist,Research & Development,5410,Yes,1,1,4,No
+2021,Sales Representative,Sales,2380,Yes,1,1,4,No

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaTech Attrition — Decision Dashboard</title>
+<style>
+  :root{
+    --bg:#0b1120; --panel:#131a2b; --panel2:#0e1626; --line:#1f2a44;
+    --text:#e6edf3; --muted:#94a3b8; --accent:#22d3ee; --accent2:#3b82f6;
+    --bad:#ef4444; --warn:#f59e0b; --good:#22c55e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding:28px 18px}
+  .wrap{max-width:1040px;margin:0 auto}
+  header{border-left:4px solid var(--accent);padding-left:16px;margin-bottom:26px}
+  header h1{font-size:26px;font-weight:800}
+  header p{color:var(--muted);font-size:15px;margin-top:4px}
+  .tag{display:inline-block;font-size:12px;color:var(--accent);letter-spacing:2px;font-weight:600;text-transform:uppercase}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:28px}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .kpi .v{font-size:24px;font-weight:800}
+  .kpi .l{color:var(--muted);font-size:12px;margin-top:4px}
+  .kpi.bad .v{color:var(--bad)} .kpi.warn .v{color:var(--warn)} .kpi.accent .v{color:var(--accent)}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:22px}
+  h2{font-size:18px;margin-bottom:4px}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .tabs button{background:var(--panel2);color:var(--muted);border:1px solid var(--line);
+    padding:7px 13px;border-radius:20px;font-size:13px;cursor:pointer;font-weight:600}
+  .tabs button.on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .bars{display:flex;flex-direction:column;gap:9px}
+  .row{display:grid;grid-template-columns:150px 1fr 96px;align-items:center;gap:10px;font-size:13px}
+  .row .nm{color:var(--text)} .row .nm small{color:var(--muted)}
+  .track{background:var(--panel2);border-radius:6px;height:22px;overflow:hidden;border:1px solid var(--line)}
+  .fill{height:100%;border-radius:6px 0 0 6px;display:flex;align-items:center;justify-content:flex-end;
+    padding-right:7px;font-size:11px;font-weight:700;color:#04121f;transition:width .5s}
+  .avgnote{color:var(--muted);font-size:12px;margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+  .sim{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:720px){.sim{grid-template-columns:1fr}}
+  .ctrl{margin-bottom:18px}
+  .ctrl label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}
+  .ctrl label b{color:var(--accent)}
+  input[type=range]{width:100%;accent-color:var(--accent2)}
+  .out{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .out .big{font-size:30px;font-weight:800;color:var(--good)}
+  .out .big.neg{color:var(--bad)}
+  .out .lab{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .mini{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
+  .mini .n{font-size:18px;font-weight:700} .mini .t{color:var(--muted);font-size:11px}
+  .compare{display:flex;gap:6px;align-items:flex-end;height:90px;margin-top:18px}
+  .compare .cbar{flex:1;border-radius:6px 6px 0 0;display:flex;flex-direction:column;justify-content:flex-end;
+    align-items:center;color:#fff;font-size:11px;font-weight:700;padding-bottom:4px}
+  footer{color:var(--muted);font-size:12px;text-align:center;margin-top:30px;line-height:1.7}
+  code{background:var(--panel2);padding:2px 6px;border-radius:5px;color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">Workforce Intelligence · 1,470 employees</span>
+    <h1>NovaTech Attrition — Decision Dashboard</h1>
+    <p>From descriptive stats to a ₹-quantified retention decision. Every figure is computed from the raw dataset.</p>
+  </header>
+
+  <div class="kpis">
+    <div class="kpi bad"><div class="v">16.1%</div><div class="l">Overall attrition (60% above the 10% benchmark)</div></div>
+    <div class="kpi warn"><div class="v">Sales Rep</div><div class="l">Worst role — 39.8% leave</div></div>
+    <div class="kpi accent"><div class="v">Overtime</div><div class="l">Top driver — 30.5% vs 10.4%</div></div>
+    <div class="kpi warn"><div class="v">30%</div><div class="l">Leavers earn 30% less per month</div></div>
+    <div class="kpi bad"><div class="v">141</div><div class="l">High-risk employees (44% will leave)</div></div>
+  </div>
+
+  <section>
+    <h2>1 · Segment explorer</h2>
+    <div class="sub">Attrition rate by segment, against the 16.1% company average. Bar length = rate; redder = higher.</div>
+    <div class="tabs" id="tabs"></div>
+    <div class="bars" id="bars"></div>
+    <div class="avgnote" id="avgnote"></div>
+  </section>
+
+  <section>
+    <h2>2 · Retention ROI simulator <span style="color:var(--muted);font-size:13px">— the part recruiters remember</span></h2>
+    <div class="sub">The 141 high-risk employees lose ~62 people a year. Drag the levers: should NovaTech run a targeted retention programme?</div>
+    <div class="sim">
+      <div>
+        <div class="ctrl">
+          <label>Replacement cost <b id="vMonths">6 months</b> of salary</label>
+          <input type="range" id="months" min="3" max="18" value="6">
+        </div>
+        <div class="ctrl">
+          <label>Programme cost / employee / yr <b id="vProg">₹18,000</b></label>
+          <input type="range" id="prog" min="0" max="60000" step="1000" value="18000">
+        </div>
+        <div class="ctrl">
+          <label>Expected attrition reduction <b id="vRed">30%</b></label>
+          <input type="range" id="red" min="0" max="50" value="30">
+        </div>
+        <div class="compare" id="compare"></div>
+      </div>
+      <div class="out">
+        <div class="lab">Net annual benefit</div>
+        <div class="big" id="net">—</div>
+        <div class="grid2">
+          <div class="mini"><div class="n" id="inaction">—</div><div class="t">Cost of doing nothing</div></div>
+          <div class="mini"><div class="n" id="saved">—</div><div class="t">Turnover cost avoided</div></div>
+          <div class="mini"><div class="n" id="pcost">—</div><div class="t">Programme cost</div></div>
+          <div class="mini"><div class="n" id="roi">—</div><div class="t">Return per ₹1 spent</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Method: risk tier = additive score over Overtime, bottom-quartile income, low job satisfaction,
+    ≥4 yrs since promotion, poor work-life balance — validated against actual attrition (Low 7.7% · Med 19.5% · High 44.0%).<br>
+    Replacement-cost benchmark is adjustable (HR literature: 50–200% of annual salary). Monetary values are the dataset's nominal units (₹).
+  </footer>
+</div>
+
+<script>
+const AVG = 16.1;
+const SEG = {
+  "Overtime":   [["Working overtime",30.5,416],["No overtime",10.4,1054]],
+  "Department": [["Sales",20.6,446],["Human Resources",19.0,63],["R&D",13.8,961]],
+  "Job role":   [["Sales Representative",39.8,83],["Laboratory Technician",23.9,259],["Human Resources",23.1,52],
+                 ["Sales Executive",17.5,326],["Research Scientist",16.1,292],["Healthcare Rep",6.9,131],
+                 ["Manufacturing Dir",6.9,145],["Manager",4.9,102],["Research Director",2.5,80]],
+  "Tenure (yrs)":[["0-1",34.9,215],["2-3",18.4,255],["4-5",13.1,306],["6-10",12.3,448],["11-15",6.5,108],["16+",9.4,138]],
+  "Age":        [["18-25",35.8,123],["26-35",19.1,606],["36-45",9.2,468],["46-60",12.5,273]],
+  "Stock options":[["Level 0",24.4,631],["Level 1",9.4,596],["Level 2",7.6,158],["Level 3",17.6,85]],
+  "Distance (km)":[["1-5",13.8,null],["6-10",14.5,null],["11-15",21.7,null],["16-20",18.4,null],["21-29",22.1,null]],
+  "Risk tier":  [["High",44.0,141],["Medium",19.5,614],["Low",7.7,715]]
+};
+const MAXRATE = 45;
+function colorFor(r){ if(r>=25)return"#ef4444"; if(r>=AVG)return"#f59e0b"; return"#22c55e"; }
+
+const tabs=document.getElementById('tabs'), bars=document.getElementById('bars'), avgnote=document.getElementById('avgnote');
+Object.keys(SEG).forEach((k,i)=>{
+  const b=document.createElement('button'); b.textContent=k; if(i===0)b.className='on';
+  b.onclick=()=>{[...tabs.children].forEach(c=>c.className='');b.className='on';draw(k);};
+  tabs.appendChild(b);
+});
+function draw(key){
+  bars.innerHTML='';
+  SEG[key].forEach(([nm,rate,n])=>{
+    const row=document.createElement('div'); row.className='row';
+    row.innerHTML=`<div class="nm">${nm}${n?` <small>n=${n}</small>`:''}</div>
+      <div class="track"><div class="fill" style="width:${(rate/MAXRATE*100).toFixed(1)}%;background:${colorFor(rate)}">${rate}%</div></div>
+      <div style="color:${colorFor(rate)};font-weight:700;text-align:right">${rate>AVG?'▲':'▼'} ${Math.abs(rate-AVG).toFixed(1)}pp</div>`;
+    bars.appendChild(row);
+  });
+  avgnote.textContent=`Dashed reference = company average ${AVG}%. ▲/▼ shows gap vs that average in percentage points.`;
+}
+draw('Overtime');
+
+// ---- ROI simulator ----
+const HEAD=141, BASE_RATE=0.44, INCOME=5319;
+const months=document.getElementById('months'), prog=document.getElementById('prog'), red=document.getElementById('red');
+const fmt=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+function calc(){
+  const m=+months.value, p=+prog.value, r=+red.value/100;
+  document.getElementById('vMonths').textContent=m+' months';
+  document.getElementById('vProg').textContent=fmt(p);
+  document.getElementById('vRed').textContent=(r*100).toFixed(0)+'%';
+  const leavers=HEAD*BASE_RATE;
+  const replace=m*INCOME;
+  const inaction=leavers*replace;
+  const saved=leavers*r*replace;
+  const pcost=HEAD*p;
+  const net=saved-pcost;
+  const roi=pcost>0?saved/pcost:0;
+  document.getElementById('inaction').textContent=fmt(inaction);
+  document.getElementById('saved').textContent=fmt(saved);
+  document.getElementById('pcost').textContent=fmt(pcost);
+  document.getElementById('roi').textContent=(roi).toFixed(1)+'×';
+  const netEl=document.getElementById('net');
+  netEl.textContent=fmt(net); netEl.className='big'+(net<0?' neg':'');
+  const cmp=document.getElementById('compare');
+  const top=Math.max(inaction,Math.abs(net),1);
+  cmp.innerHTML=`
+    <div class="cbar" style="height:${(inaction/top*100)}%;background:#ef4444">Inaction</div>
+    <div class="cbar" style="height:${(saved/top*100)}%;background:#3b82f6">Saved</div>
+    <div class="cbar" style="height:${(Math.abs(net)/top*100)}%;background:${net<0?'#ef4444':'#22c55e'}">Net</div>`;
+}
+[months,prog,red].forEach(s=>s.addEventListener('input',calc));
+calc();
+</script>
+</body>
+</html>
