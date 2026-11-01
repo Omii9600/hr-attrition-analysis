@@ -6,7 +6,7 @@ A 16.1% attrition rate — 60% above the 10% industry benchmark — is bleeding 
 This project doesn't stop at *"which department leaves most."* It identifies **who** is at risk,
 **why**, and **whether intervening pays for itself**.
 
-🔗 **[Open the interactive dashboard →](https://OmYourUsername.github.io/hr-attrition-analysis/dashboard.html)**
+🔗 **[Open the interactive dashboard →](https://omii9600.github.io/hr-attrition-analysis/dashboard.html)**
 *(segment explorer + a retention-ROI simulator you can drag)*
 
 ---
